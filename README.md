@@ -18,7 +18,7 @@
 Sou **Professor PSS de Tecnologia do Estado do Paraná** e desenvolvedor web em constante evolução.
 
 - 🎓 **Origem:** Atuo na área de Tecnologia da Informação/Educação no Paraná, aliando comunicação, disciplina e trabalho em equipe.
-- 💻 **Foco Atual:** Desenvolvimento Front-end / Full Stack (HTML, CSS, JavaScript, React, SQL, NodeJS ).
+- 💻 **Foco Atual:** Desenvolvimento Front-end / Full Stack (HTML, CSS, JavaScript, React, SQL, Java ).
 - 🎯 **Meta Profissional:** Migrar/Avançar para o mercado de desenvolvimento de software, integrando o time de uma **empresa de tecnologia** para criar aplicações modernas, funcionais e de alto impacto.
 
 > 📊 *Indicadores da minha curva de aprendizado e evolução prática no desenvolvimento de software.*
@@ -93,9 +93,9 @@ Sou **Professor PSS de Tecnologia do Estado do Paraná** e desenvolvedor web em 
 - ✅ Tailwind / Grid & Flexbox
 - 🔄 JavaScript ES6+ & DOM
 - 🔄 React
-- 🔄 node JS
+- 🔄TypeScript
 - 🔄 Banco de Dados SQL
-- ⬜ TypeScript
+- ⬜ Java
 - ⬜ Docker & Deploy
 - ⬜ Primeira oportunidade como Dev Full Stack
 
